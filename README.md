@@ -421,6 +421,7 @@ The reported performance does not establish real-world banking fraud detection e
 ## 👨‍💻 Author
 
 **Narendra Nandyala**
+***Jr Works Manager (Group-B Gazetted, Ministry of Defence, Govt of India)***
 
 AI/ML | Generative AI | Agentic AI | Cloud | DevSecOps
 
